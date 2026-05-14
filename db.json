@@ -1,0 +1,76 @@
+{
+  "properties": [
+    {
+      "id": "1",
+      "title": "Modern Apartment",
+      "description": "Beautiful apartment in Nairobi CBD",
+      "price": 120000,
+      "status": "pending",
+      "image": "/images/house1.jpg",
+      "agent": "John Doe",
+      "client": null
+    },
+    {
+      "title": "Hunid Homes",
+      "location": "Kilimani",
+      "price": 350000,
+      "status": "Sold",
+      "id": "8lmaZOWiSxM"
+    },
+    {
+      "title": "Tilisi ",
+      "location": "Limuru",
+      "price": 400000,
+      "status": "Sold",
+      "id": "NxqIKgZQS2g"
+    },
+    {
+      "title": "Ivory",
+      "location": "Kiambu",
+      "price": 200000,
+      "status": "Available",
+      "id": "R07AZKOdMgs"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Jennifer Kosencha",
+      "email": "jenniferkosencha@gmail.com",
+      "phone": "0704239554",
+      "id": "sA3ng_bNKlE"
+    },
+    {
+      "name": "Christian Kamau",
+      "email": "christiankamau@gmail.com",
+      "phone": "0798765432",
+      "id": "Ofx4JuhxSUQ"
+    },
+    {
+      "name": "James Karanja",
+      "email": "jameskaranja@gmail.com",
+      "phone": "0712345678",
+      "id": "ogvlSzSD6gU"
+    },
+    {
+      "name": "Jennifer Mukinka",
+      "email": "jennifersencha@gmail.com",
+      "phone": "0704248554",
+      "id": "cqBytsnQMl0"
+    }
+  ],
+  "clients": [
+    {
+      "name": "James Karanja",
+      "email": "jameskaranja@gmail.com",
+      "phone": "0712345666",
+      "id": "zjmOyoosCI4"
+    },
+    {
+      "name": "John Doe",
+      "email": "johndoe@gmail.com",
+      "phone": "0756786468",
+      "id": "127Y3F67q_o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
