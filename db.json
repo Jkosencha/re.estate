@@ -5,7 +5,7 @@
       "title": "Modern Apartment",
       "description": "Beautiful apartment in Nairobi CBD",
       "price": 120000,
-      "status": "pending",
+      "status": "Sold",
       "image": "/images/house1.jpg",
       "agent": "John Doe",
       "client": null
@@ -28,17 +28,11 @@
       "title": "Ivory",
       "location": "Kiambu",
       "price": 200000,
-      "status": "Available",
+      "status": "Sold",
       "id": "R07AZKOdMgs"
     }
   ],
   "agents": [
-    {
-      "name": "Jennifer Kosencha",
-      "email": "jenniferkosencha@gmail.com",
-      "phone": "0704239554",
-      "id": "sA3ng_bNKlE"
-    },
     {
       "name": "Christian Kamau",
       "email": "christiankamau@gmail.com",
@@ -70,6 +64,40 @@
       "email": "johndoe@gmail.com",
       "phone": "0756786468",
       "id": "127Y3F67q_o"
+    }
+  ],
+  "showings": [
+    {
+      "propertyId": "8lmaZOWiSxM",
+      "clientId": "zjmOyoosCI4",
+      "agentId": "Ofx4JuhxSUQ",
+      "date": "2026-05-14",
+      "status": "completed",
+      "id": "1EJQBOn6HWM"
+    },
+    {
+      "propertyId": "NxqIKgZQS2g",
+      "clientId": "127Y3F67q_o",
+      "agentId": null,
+      "date": "2026-05-15",
+      "status": "completed",
+      "id": "GK2Z6UKhPc8"
+    },
+    {
+      "propertyId": "1",
+      "clientId": "zjmOyoosCI4",
+      "agentId": "ogvlSzSD6gU",
+      "date": "2026-05-16",
+      "status": "cancelled",
+      "id": "UcX96264K1I"
+    },
+    {
+      "propertyId": "R07AZKOdMgs",
+      "clientId": "127Y3F67q_o",
+      "agentId": null,
+      "date": "2026-05-15",
+      "status": "completed",
+      "id": "bBpotXmuhUg"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

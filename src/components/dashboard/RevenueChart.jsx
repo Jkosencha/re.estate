@@ -43,7 +43,7 @@ function RevenueChart({ properties }) {
   ];
 
   return (
-    <div className="bg-white p-6 rounded-2xl shadow-sm h-[400px]">
+    <div className="bg-cyan-800 p-6 rounded-2xl shadow-sm h-[400px]">
       <h2 className="text-xl font-semibold mb-6">
         Revenue Overview
       </h2>

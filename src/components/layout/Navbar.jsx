@@ -2,8 +2,8 @@ import { FaBell, FaSearch } from "react-icons/fa";
 
 function Navbar() {
   return (
-    <div className="bg-white px-6 py-4 flex justify-between items-center shadow-sm">
-      <div className="flex items-center bg-gray-100 px-4 py-2 rounded-xl w-96">
+    <div className="bg-black px-6 py-4 flex justify-between items-center shadow-sm">
+      <div className="flex items-center bg-gray-300 px-4 py-2 rounded-xl w-96">
         <FaSearch className="text-gray-400" />
 
         <input

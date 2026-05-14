@@ -14,7 +14,7 @@ function PropertyPerformance({ properties }) {
         );
 
   return (
-    <div className="bg-gradient-to-br from-emerald-900 to-emerald-400 text-white p-6 rounded-2xl shadow-sm">
+    <div className="bg-gradient-to-br from-cyan-900 to-cyan-400 text-white p-6 rounded-2xl shadow-sm">
       <h2 className="text-2xl font-semibold mb-6">
         Property Performance
       </h2>

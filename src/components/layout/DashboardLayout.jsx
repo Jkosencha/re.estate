@@ -4,7 +4,7 @@ import Navbar from "./Navbar";
 
 function DashboardLayout() {
   return (
-    <div className="flex min-h-screen bg-gray-100">
+    <div className="flex min-h-screen bg-black">
       {/* SIDEBAR */}
       <Sidebar />
 
@@ -12,7 +12,7 @@ function DashboardLayout() {
       <div className="flex-1 flex flex-col">
         <Navbar />
 
-        <main className="p-6 flex-1 overflow-y-auto">
+        <main className="p-6 bg-cyan-950 flex-1 overflow-y-auto">
           <Outlet />
         </main>
       </div>

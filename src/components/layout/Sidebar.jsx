@@ -45,7 +45,7 @@ function Sidebar() {
     <div className="w-64 min-h-screen bg-cyan-900 text-white p-5 hidden md:block">
       {/* LOGO */}
       <div className="mb-10">
-        <h1 className="text-3xl font-bold text-emerald-400">
+        <h1 className="text-3xl font-bold text-cyan-600">
           Re.Estate
         </h1>
 
@@ -64,7 +64,7 @@ function Sidebar() {
             className={({ isActive }) =>
               `flex items-center gap-3 p-3 rounded-xl transition-all duration-200 ${
                 isActive
-                  ? "bg-emerald-500 text-white shadow-md"
+                  ? "bg-cyan-950 text-white shadow-md"
                   : "text-gray-200 hover:bg-cyan-800"
               }`
             }

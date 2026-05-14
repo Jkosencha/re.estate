@@ -60,8 +60,8 @@ export default function Dashboard() {
     <div className="p-6">
       {/* PAGE TITLE */}
       <div className="mb-8">
-        <h1 className="text-4xl font-bold">Dashboard Overview</h1>
-        <p className="text-gray-500 mt-2">
+        <h1 className="text-4xl text-amber-50 font-bold">Dashboard Overview</h1>
+        <p className="text-gray-300 mt-2">
           Monitor your properties, clients, and agents.
         </p>
       </div>
@@ -105,12 +105,12 @@ export default function Dashboard() {
       {/* CHARTS */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {/* REVENUE CHART */}
-        <div className="lg:col-span-2 bg-white rounded-xl shadow-md p-4">
+        <div className="lg:col-span-2 bg-black rounded-xl shadow-md p-4">
           <RevenueChart properties={properties} />
         </div>
 
         {/* PROPERTY PERFORMANCE */}
-        <div className="bg-white rounded-xl shadow-md p-4">
+        <div className="bg-black rounded-xl shadow-md p-4">
           <PropertyPerformance properties={properties} />
         </div>
       </div>
